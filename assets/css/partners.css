@@ -1,0 +1,63 @@
+/* Partners Component - BEM */
+.c-partners {
+    padding: 3.875rem 0 5.125rem;
+    text-align: center;
+    background-color: #fff;
+}
+
+.c-partners__header {
+    max-width: 700px;
+    margin-right: auto;
+    margin-bottom: 60px;
+    margin-left: auto;
+}
+
+.c-partners__title {
+    color: #008bcf;
+    font-family: var(--font-lato);
+    font-size: 2.625rem;
+    font-weight: 300;
+    margin-bottom: 1rem;
+}
+
+.c-partners__description {
+    font-family: var(--font-lato);
+    font-size: 1.125rem;
+    font-weight: 300;
+    color: #4a4a4a;
+    line-height: 1.6;
+}
+
+.c-partners__grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.c-partners__item {
+    width: 370px;
+    height: auto;
+    background-color: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* padding: 30px; */
+}
+
+.c-partners__logo {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.c-partners__item:hover .c-partners__logo {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+@media (max-width: 768px) {
+    .c-partners {
+        display: none;
+    }
+}

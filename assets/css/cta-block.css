@@ -1,0 +1,98 @@
+/* CTA Block Component - BEM */
+.c-cta-block {
+    position: relative;
+    width: 100%;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff;
+    padding: 140px 0 80px; /* Space for the Steps overlap */
+    text-align: center;
+    z-index: 1;
+}
+
+.c-cta-block--mobile-only {
+    display: none;
+}
+
+/* Background overlay */
+.c-cta-block::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 139, 207, 0.4); /* Branding blue overlay */
+    z-index: 1;
+}
+
+.c-cta-block__container {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.c-cta-block__title {
+    font-family: var(--font-lato);
+    font-size: 3rem;
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+.c-cta-block__description {
+    font-family: var(--font-lato);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5rem;
+    margin-bottom: 2.5rem;
+    color: #fff;
+}
+
+.c-cta-block__button {
+    display: inline-block;
+    background-color: transparent;
+    border: 2px solid #fff;
+    border-radius: 100px;
+    color: #fff;
+    text-decoration: none;
+    padding: 1rem 3rem;
+    font-family: var(--font-lato);
+    font-weight: 900;
+    font-size: 0.875rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.c-cta-block__button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+    .c-cta-block {
+        padding: 1.68rem 0 3rem;
+        min-height: 300px;
+    }
+    .c-cta-block--mobile-only {
+        display: flex;
+    }
+    .c-cta-block__title {
+        font-size: 1.5rem;
+        font-weight: 400;
+    }
+    .c-cta-block__description {
+        font-size: 0.875rem;
+        margin-bottom: 2rem;
+    }
+    .c-cta-block__button {
+        padding: 0.8rem 2rem;
+    }
+}

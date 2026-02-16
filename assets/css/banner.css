@@ -1,0 +1,59 @@
+/* Banner Component - BEM */
+.c-banner {
+    position: relative;
+    width: 100%;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff;
+    padding: 80px 0 280px; /* More top padding to account for Features overlap */
+    text-align: center;
+    z-index: 1;
+}
+
+.c-banner__container {
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.c-banner__title {
+    color: #008bcf;
+    font-family: var(--font-lato);
+    font-size: 2.625rem;
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 0.8rem;
+}
+
+.c-banner__title strong {
+    font-weight: 700;
+}
+
+.c-banner__description {
+    max-width: 500px;
+    font-family: var(--font-lato);
+    font-size: 1.125rem;
+    font-weight: 300;
+    line-height: 1.625rem;
+    color: #4a4a4a;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .c-banner {
+        min-height: 15vh;
+        padding: 2.3rem 0 1.125rem;
+    }
+    .c-banner__title {
+        font-size: 1.5rem;
+    }
+    .c-banner__description {
+        font-size: 0.875rem;
+        line-height: 1.3;
+    }
+}
